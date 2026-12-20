@@ -1,0 +1,42 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 5 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 482 >>
+stream
+BT /F1 22 Tf 72 760 Td (INVOICE / SALES ACCOUNT) Tj
+/F1 12 Tf 0 -38 Td (Invoice for customer request Z-2024-0187) Tj
+0 -24 Td (Date: 12 December 2024) Tj
+0 -24 Td (Customer: OOO Severnij potok) Tj
+0 -24 Td (INN: 7708123456) Tj
+0 -42 Td (ITEMS) Tj
+/F1 10 Tf 0 -24 Td (9 selected items) Tj
+0 -20 Td (Estimated total: 131 786 RUB) Tj
+0 -20 Td (One requested item is still awaiting supplier selection.) Tj
+0 -38 Td (This document is a prototype invoice for the submitted request.) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000774 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+844
+%%EOF

@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Северный поток · Кабинет покупателя</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+
+  <header>
+    <div class="wrap top">
+      <a class="brand" href="/"><i>С</i>Северный поток</a>
+      <span>Кабинет покупателя <b class="avatar">АП</b></span>
+    </div>
+  </header>
+
+  <main class="wrap">
+
+    <div class="crumb">
+      Кабинет <em>/</em> Мои заявки <em>/</em> З-2024-0187
+    </div>
+
+    <section class="hero">
+      <div>
+        <label>ВАША ЗАЯВКА</label>
+        <h1>Заявка №З-2024-0187</h1>
+        <p>от 12 декабря 2024 · ООО «Северный поток»</p>
+      </div>
+      <a class="btn" href="/download/invoice" download>↓ &nbsp;Скачать счёт PDF</a>
+    </section>
+
+    <section class="panel progress">
+      <div class="panel-head">
+        <div>
+          <h2>Как продвигается заявка</h2>
+          <p>Мы подбираем товары по вашим условиям</p>
+        </div>
+        <label class="demo">
+          Демо-состояние
+          <select id="state">
+            <option value="search">Подбор товаров</option>
+            <option value="ready">Предложение готово</option>
+            <option value="action">Нужно ваше решение</option>
+          </select>
+        </label>
+      </div>
+      <div class="timeline" id="timeline"></div>
+      <div class="notice" id="notice"></div>
+    </section>
+
+    <div class="grid">
+
+      <div>
+
+        <section class="panel products">
+          <div class="panel-head">
+            <div>
+              <h2>Подобранные товары</h2>
+              <p>Связь исходной позиции и предложения поставщика</p>
+            </div>
+            <span class="counter"><b>9</b> из 10 позиций</span>
+          </div>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>Ваша позиция</th>
+                  <th>Предложение поставщика</th>
+                  <th>Кол-во</th>
+                  <th>Цена</th>
+                  <th>Сумма</th>
+                  <th>Отгрузка</th>
+                </tr>
+              </thead>
+              <tbody id="items"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="panel pending">
+          <span class="pending-icon">⌛</span>
+          <div>
+            <h3>1 позиция ещё в подборе</h3>
+            <p>«Кресло офисное с подголовником», 4 шт. Цена появится после подбора и изменит итоговую сумму.</p>
+          </div>
+          <small>Ожидает подбора</small>
+        </section>
+
+      </div>
+
+      <aside>
+
+        <section class="panel total">
+          <label>ТЕКУЩИЙ ИТОГ</label>
+          <strong>131 786 ₽</strong>
+          <p>по 9 оценённым позициям</p>
+          <hr>
+          <div>Подобрано <b>9 позиций</b></div>
+          <div>Не оценено <b class="orange">1 позиция</b></div>
+          <blockquote>
+            Итог предварительный — после подбора последнего товара сумма может измениться.
+          </blockquote>
+          <a class="btn full" href="/download/invoice" download>Скачать счёт</a>
+        </section>
+
+        <section class="panel details">
+          <h3>Реквизиты покупателя</h3>
+          <dl>
+            <dt>Плательщик</dt>
+            <dd>ООО «Северный поток»</dd>
+            <dt>ИНН</dt>
+            <dd>7708123456</dd>
+            <dt>Адрес</dt>
+            <dd>125047, г. Москва, ул. Лесная, д. 7</dd>
+            <dt>Контакт</dt>
+            <dd>
+              Анна Петрова<br>
+              <a href="tel:+74951234567">+7 (495) 123-45-67</a>
+            </dd>
+          </dl>
+        </section>
+
+      </aside>
+
+    </div>
+
+    <footer>
+      Есть вопросы по заявке? <a href="mailto:support@severpotok.example">Напишите менеджеру</a>
+      <span>Последнее обновление: сегодня, 14:32</span>
+    </footer>
+
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
